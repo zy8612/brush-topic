@@ -4,17 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="dd458da6-c13b-4956-8651-a5261b51d454" name="更改" comment="brush-topic">
-      <change afterPath="$PROJECT_DIR$/topic-service/topic-service-topic/src/main/resources/mapper/TopicDailyStagingMapper.xml" afterDir="false" />
+    <list default="true" id="dd458da6-c13b-4956-8651-a5261b51d454" name="更改" comment="每日推荐功能优化">
       <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/3b9bb91c-9d1b-482f-ac4e-076bfe8c37e4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/3b9bb91c-9d1b-482f-ac4e-076bfe8c37e4.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/topic-service/topic-service-ai/target/classes/com/ey/topic/ai/service/strategy/chat/ChatStrategyFactory.class" beforeDir="false" afterPath="$PROJECT_DIR$/topic-service/topic-service-ai/target/classes/com/ey/topic/ai/service/strategy/chat/ChatStrategyFactory.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/topic-service/topic-service-topic/src/main/java/com/ey/topic/topic/mapper/TopicDailyStagingMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/topic-service/topic-service-topic/src/main/java/com/ey/topic/topic/mapper/TopicDailyStagingMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/topic-service/topic-service-order/src/main/java/com/ey/topic/order/service/impl/OrderServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/topic-service/topic-service-order/src/main/java/com/ey/topic/order/service/impl/OrderServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/topic-service/topic-service-topic/src/main/java/com/ey/topic/topic/service/impl/TopicDataServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/topic-service/topic-service-topic/src/main/java/com/ey/topic/topic/service/impl/TopicDataServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/topic-service/topic-service-topic/src/main/java/com/ey/topic/topic/task/TopicTask.java" beforeDir="false" afterPath="$PROJECT_DIR$/topic-service/topic-service-topic/src/main/java/com/ey/topic/topic/task/TopicTask.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/topic-service/topic-service-topic/target/classes/com/ey/topic/topic/service/impl/TopicDataServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/topic-service/topic-service-topic/target/classes/com/ey/topic/topic/service/impl/TopicDataServiceImpl.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/topic-service/topic-service-topic/target/classes/com/ey/topic/topic/task/TopicTask.class" beforeDir="false" afterPath="$PROJECT_DIR$/topic-service/topic-service-topic/target/classes/com/ey/topic/topic/task/TopicTask.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +25,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -82,7 +81,7 @@
     "Spring Boot.WebGatewayApplication.executor": "Run",
     "database.data.extractors.current.export.id": "Comma-separated (CSV)_id",
     "extract.method.default.visibility": "private",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "demo-1",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/DevApps/ProjectCode/brush-topic/brush-topic-backend/topic-service/topic-service-topic/src/main/java/com/ey/topic/topic/mapper",
     "node.js.detected.package.eslint": "true",
@@ -92,7 +91,7 @@
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "D:/DevApps/ProjectCode/brush-topic/brush-topic-backend/topic-service/topic-service-pay/src/main/java/com/ey/Main.java",
     "run.configurations.included.in.services": "true",
-    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "settings.editor.selected.configurable": "project.propVCSSupport.Mappings",
     "vue.rearranger.settings.migration": "true",
     "应用程序.AdminGatewayApplication.executor": "Run"
   },
@@ -229,10 +228,10 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Spring Boot.TopicSystemApplication" />
         <item itemvalue="Spring Boot.WebGatewayApplication" />
         <item itemvalue="Spring Boot.TopicSecurityApplication" />
         <item itemvalue="Spring Boot.TopicAiApplication" />
-        <item itemvalue="Spring Boot.TopicSystemApplication" />
         <item itemvalue="Spring Boot.AdminGatewayApplication" />
       </list>
     </recent_temporary>
@@ -240,8 +239,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26830.84" />
-        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.26830.84" />
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
       </set>
     </attachedChunks>
   </component>
@@ -351,7 +350,14 @@
       <workItem from="1760660805745" duration="1949000" />
       <workItem from="1760671006868" duration="2739000" />
       <workItem from="1760802450642" duration="3639000" />
-      <workItem from="1760845638495" duration="17261000" />
+      <workItem from="1760845638495" duration="19452000" />
+      <workItem from="1760877332533" duration="3930000" />
+      <workItem from="1761186286123" duration="1992000" />
+      <workItem from="1761988400564" duration="1388000" />
+      <workItem from="1761998710301" duration="660000" />
+      <workItem from="1762582103742" duration="620000" />
+      <workItem from="1763087905745" duration="1810000" />
+      <workItem from="1763280879013" duration="334000" />
     </task>
     <task id="LOCAL-00001" summary="brush-topic">
       <option name="closed" value="true" />
@@ -361,7 +367,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760325381986</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="每日推荐功能优化">
+      <option name="closed" value="true" />
+      <created>1760865885909</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1760865885909</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -372,7 +386,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="demo-1" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -383,7 +409,8 @@
       <path value="$PROJECT_DIR$" />
     </ignored-roots>
     <MESSAGE value="brush-topic" />
-    <option name="LAST_COMMIT_MESSAGE" value="brush-topic" />
+    <MESSAGE value="每日推荐功能优化" />
+    <option name="LAST_COMMIT_MESSAGE" value="每日推荐功能优化" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

@@ -15,6 +15,7 @@ import com.ey.model.dto.system.SysNoticeDto;
 import com.ey.model.dto.system.SysUserDto;
 import com.ey.model.entity.order.MemberOrder;
 import com.ey.model.entity.system.SysUser;
+import com.ey.security.mapper.SysUserMapper;
 import com.ey.topic.order.mapper.OrderMapper;
 import com.ey.topic.order.service.OrderService;
 import lombok.RequiredArgsConstructor;
@@ -28,6 +29,7 @@ public class OrderServiceImpl extends ServiceImpl<OrderMapper, MemberOrder> impl
     private final OrderMapper orderMapper;
     private final SecurityFeignClient securityFeignClient;
     private final SystemFeignClient systemFeignClient;
+    private final SysUserMapper sysUserMapper;
 
     /**
      * 创建订单
